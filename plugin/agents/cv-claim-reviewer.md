@@ -39,7 +39,7 @@ to refute it:
 
 Report only what you could refute. For each finding:
 
-```
+```text
 <file>:<line>  <rule number and name>
   claim:    "<the exact text>"
   evidence: <the ledger fact id and what it says, or "no fact holds this">
