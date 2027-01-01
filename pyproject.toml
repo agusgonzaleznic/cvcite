@@ -20,7 +20,7 @@ classifiers = [
 ]
 dependencies = [
   "rendercv[full]==2.8",
-  "pypdf>=6.21",
+  "pypdf>=7.2",
   "pdfminer.six>=20260107",
   "ruamel.yaml>=0.19",
 ]
